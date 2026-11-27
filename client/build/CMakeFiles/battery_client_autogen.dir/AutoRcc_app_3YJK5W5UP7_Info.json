@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "C:/my/work/proga/Battery/client/build/battery_client_autogen",
+	"CMAKE_BINARY_DIR" : "C:/my/work/proga/Battery/client/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/my/work/proga/Battery/client/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/my/work/proga/Battery/client",
+	"CMAKE_SOURCE_DIR" : "C:/my/work/proga/Battery/client",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "C:/my/work/proga/Battery/client/build/battery_client_autogen/include",
+	"INPUTS" : [ "C:/my/work/proga/Battery/client/resources/icon.svg" ],
+	"LOCK_FILE" : "C:/my/work/proga/Battery/client/build/CMakeFiles/battery_client_autogen.dir/AutoRcc_app_3YJK5W5UP7_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "app" ],
+	"OUTPUT_CHECKSUM" : "3YJK5W5UP7",
+	"OUTPUT_NAME" : "qrc_app.cpp",
+	"RCC_EXECUTABLE" : "C:/my/Programs/Qt/6.12.1/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/my/work/proga/Battery/client/build/CMakeFiles/battery_client_autogen.dir/AutoRcc_app_3YJK5W5UP7_Used.txt",
+	"SOURCE" : "C:/my/work/proga/Battery/client/resources/app.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

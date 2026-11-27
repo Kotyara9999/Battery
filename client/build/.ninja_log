@@ -1,0 +1,26 @@
+# ninja log v6
+21	855	8175174947627659	battery_client_autogen/timestamp	296ee2c5e917b6c2
+953	1021	8175174949167395	CMakeFiles/battery_client.dir/battery_client_autogen/3YJK5W5UP7/qrc_app.cpp.obj	f08bd6a39661662
+21	855	8175174947627659	battery_client_autogen/mocs_compilation.cpp	296ee2c5e917b6c2
+936	3268	8175174948987378	CMakeFiles/battery_client.dir/battery_client_autogen/mocs_compilation.cpp.obj	e519c593875139e6
+21	855	8175174947627659	C:/my/work/proga/Battery/client/build/battery_client_autogen/timestamp	296ee2c5e917b6c2
+946	3077	8175174949087393	CMakeFiles/battery_client.dir/src/apiclient.cpp.obj	bc75b1fad4a68f0f
+1266	3768	8174904354758927	CMakeFiles/battery_client.dir/src/friendsdialog.cpp.obj	12cd92ec490951b7
+744	3148	8175164055535176	CMakeFiles/battery_client.dir/src/batterywidget.cpp.obj	5e925d7d47258f97
+21	855	8175174947627659	C:/my/work/proga/Battery/client/build/battery_client_autogen/mocs_compilation.cpp	296ee2c5e917b6c2
+856	936	8175174948927163	battery_client_autogen/3YJK5W5UP7/qrc_app.cpp	3e92da9d7cf79eaf
+856	936	8175174948927163	C:/my/work/proga/Battery/client/build/battery_client_autogen/3YJK5W5UP7/qrc_app.cpp	3e92da9d7cf79eaf
+693	2457	8174930979494554	CMakeFiles/battery_client.dir/src/settingsdialog.cpp.obj	2d2d7d4514025669
+950	2755	8175174949127376	CMakeFiles/battery_client.dir/src/addstatedialog.cpp.obj	ad6c1ad42e2ab102
+751	2915	8175164055615158	CMakeFiles/battery_client.dir/src/authdialog.cpp.obj	de4559a25e0d0dac
+940	2606	8175174949027386	CMakeFiles/battery_client.dir/src/main.cpp.obj	7f593be639e88314
+943	3771	8175174949057372	CMakeFiles/battery_client.dir/src/mainwindow.cpp.obj	cd9c653e612e0adb
+3771	3928	8175174977338521	battery_client.exe	b2ce04091bee7170
+34	579	8175185637621999	battery_client_autogen/timestamp	296ee2c5e917b6c2
+34	579	8175185637621999	battery_client_autogen/mocs_compilation.cpp	296ee2c5e917b6c2
+34	579	8175185637621999	C:/my/work/proga/Battery/client/build/battery_client_autogen/timestamp	296ee2c5e917b6c2
+34	579	8175185637621999	C:/my/work/proga/Battery/client/build/battery_client_autogen/mocs_compilation.cpp	296ee2c5e917b6c2
+583	2283	8175185638212224	CMakeFiles/battery_client.dir/src/main.cpp.obj	7f593be639e88314
+580	2822	8175185638182212	CMakeFiles/battery_client.dir/battery_client_autogen/mocs_compilation.cpp.obj	e519c593875139e6
+586	3310	8175185638242216	CMakeFiles/battery_client.dir/src/mainwindow.cpp.obj	cd9c653e612e0adb
+3310	3466	8175185665488068	battery_client.exe	a88c3e200a500cb7

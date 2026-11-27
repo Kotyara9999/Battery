@@ -1,0 +1,9 @@
+C:/my/work/proga/Battery/client/build/CMakeFiles/battery_client.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/edit_cache.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/rebuild_cache.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/list_install_components.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/install.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/install/local.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/install/strip.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/battery_client_autogen_timestamp_deps.dir
+C:/my/work/proga/Battery/client/build/CMakeFiles/battery_client_autogen.dir
