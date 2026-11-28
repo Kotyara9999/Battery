@@ -45,7 +45,7 @@ def register(payload: RegisterRequest, db: Session = Depends(get_db)) -> TokenRe
     username = payload.username.strip()
     if not username:
         raise HTTPException(status_code=400, detail="Имя пользователя не может быть пустым")
-
+    #проверить на sql инъекцию
     exists = db.execute(select(User).where(User.username == username)).scalar_one_or_none()
     if exists is not None:
         raise HTTPException(status_code=409, detail="Пользователь уже существует")
@@ -61,6 +61,7 @@ def register(payload: RegisterRequest, db: Session = Depends(get_db)) -> TokenRe
 
 @router.post("/auth/login", response_model=TokenResponse)
 def login(payload: LoginRequest, db: Session = Depends(get_db)) -> TokenResponse:
+    #проверить на sql инъекцию
     user = db.execute(select(User).where(User.username == payload.username)).scalar_one_or_none()
     if user is None or not verify_password(payload.password, user.password_hash):
         raise HTTPException(

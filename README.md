@@ -104,3 +104,10 @@ C:\my\Programs\Qt\6.12.1\mingw_64\bin\windeployqt.exe --release --no-translation
 
 - **Сервер:** FastAPI, Uvicorn, SQLAlchemy, SQLite, PyJWT, bcrypt
 - **Клиент:** C++17, Qt 6 Widgets/Network/Svg, CMake, QNetworkAccessManager, QSettings
+
+## Возможности расширения
+
+- Перенести выбор сервера в меню регистрации.
+- Добавить поддержку смайликов.
+- Добавить совместимость с Telegramm. Добавлять текущий статус из приложения в статус в месенджере.
+- Проверить на безопасность. В некоторых местах обнаружены возможные места для SQL-инъекций.
