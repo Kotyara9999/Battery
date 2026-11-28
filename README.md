@@ -49,7 +49,7 @@ set BATTERY_PORT=8100
 python run.py
 ```
 
-Swagger-документация: `http://<адрес>:8000/docs`
+Документация: `http://<адрес>:8000/docs`
 
 ### Тесты
 
